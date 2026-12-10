@@ -1,0 +1,134 @@
+<!doctype html>
+<!--
+THESIS: Una presentación profesional breve, sin cuadrícula de proyectos ni credenciales inventadas.
+OWN-WORLD: Blanco frío, tinta y azul GitHub; filetes finos y un monograma trazado.
+STORY: Identificar a Gerard, entender su interés por colaborar y visitar su perfil.
+FIRST VIEWPORT: Nombre y enlace a la izquierda; una firma gráfica ocupa la derecha en escritorio.
+FORM: Una sola sección, en el registro visual del perfil de GitHub.
+-->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Presentación de Gerard Inglés Camats y enlace a su perfil de GitHub.">
+  <title>Gerard Inglés Camats · GitHub</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6f8fa;
+      --ink: #172231;
+      --muted: #47576a;
+      --rule: #ccd6e0;
+      --blue: #234c83;
+      --blue-hover: #173660;
+      --plate: #e8eff8;
+      font: 100%/1.55 system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      min-block-size: 100vh;
+      margin: 0 auto;
+      inline-size: min(72rem, calc(100% - clamp(2rem, 9vw, 8rem)));
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+
+    header, footer {
+      display: flex;
+      align-items: center;
+      min-block-size: 4.5rem;
+      font-size: .875rem;
+      color: var(--muted);
+    }
+
+    header { border-block-end: 1px solid var(--rule); }
+    footer { border-block-start: 1px solid var(--rule); }
+    .handle { color: var(--blue); font-weight: 650; }
+    main {
+      display: grid;
+      align-content: center;
+      gap: 2.5rem;
+      padding-block: clamp(3rem, 8vw, 8rem);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.65rem, 7.1vw, 6rem);
+      font-weight: 680;
+      letter-spacing: -.04em;
+      line-height: 1.03;
+    }
+
+    h1 span { display: block; }
+    p {
+      margin: 1.375rem 0 1.75rem;
+      max-inline-size: 35ch;
+      font-size: clamp(1rem, 1.8vw, 1.1875rem);
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      min-block-size: 3rem;
+      align-items: center;
+      gap: .75rem;
+      padding: .5rem 1rem;
+      border: 1px solid transparent;
+      border-radius: .375rem;
+      background: var(--blue);
+      color: white;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .profile-link:hover { background: var(--blue-hover); }
+    .profile-link:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px;
+    }
+    .plate {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+      max-inline-size: 25rem;
+      color: var(--blue);
+      background: var(--plate);
+      border: 1px solid var(--rule);
+    }
+
+    @media (min-width: 48rem) {
+      main {
+        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 5rem);
+      }
+      .plate { justify-self: end; }
+    }
+  </style>
+</head>
+<body>
+  <header><span class="handle">@ginglesc</span></header>
+  <main>
+    <div>
+      <h1>Gerard <span>Inglés Camats</span></h1>
+      <p>Me interesa compartir ideas y colaborar en proyectos de software. Puedes conocerme mejor a través de mi perfil de GitHub.</p>
+      <a class="profile-link" href="https://github.com/ginglesc">
+        Ver perfil en GitHub
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <path d="M6 18 18 6M8 6h10v10"/>
+        </svg>
+      </a>
+    </div>
+    <svg class="plate" aria-hidden="true" viewBox="0 0 360 284" width="360" height="284" fill="none">
+      <path d="M32 0v284M328 0v284M0 32h360M0 252h360M0 142h360M180 0v284" stroke="currentColor" stroke-opacity=".18"/>
+      <path d="M32 42V32h10m276 0h10v10M32 242v10h10m276 0h10v-10" stroke="currentColor"/>
+      <path d="M160 100a48 48 0 1 0 0 84v-37h-32m138-47a48 48 0 1 0 0 84" stroke="currentColor" stroke-width="8" stroke-linecap="square"/>
+    </svg>
+  </main>
+  <footer>Gerard Inglés Camats</footer>
+</body>
+</html>
